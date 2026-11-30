@@ -1,17 +1,14 @@
 # tagent marketplace
 
-tagent's built-in plugin marketplace, in the [Claude plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces) format (`.claude-plugin/marketplace.json`). tagent reads it from GitHub, so changes pushed here show up in tagent's plugin directory within about 30 minutes, without a tagent deploy.
+tagent's built-in plugin marketplace. It's a copy of [openai/plugins](https://github.com/openai/plugins) (currently at `981b02c`), in the same Codex marketplace layout: the marketplace is `.agents/plugins/marketplace.json`, and each plugin lives in `plugins/<name>/` with a `.codex-plugin/plugin.json` manifest, its skills, MCP servers and icons.
 
-## What's in it
+tagent reads this repo from GitHub, so changes pushed here show up in tagent's plugin directory within about 30 minutes, without a tagent deploy. tagent uses each plugin's skills and MCP servers, and shows the `interface.logo` from its manifest.
 
-For now, every plugin from [openai/plugins](https://github.com/openai/plugins) that has skills or MCP servers. Each entry is pinned to the upstream commit it was synced from.
-
-## Syncing
-
-The synced entries are generated. From a tagent checkout:
+## Updating from upstream
 
 ```sh
-pnpm --filter @tagent/backend marketplace:sync <path to this repo>
+git clone --depth 1 https://github.com/openai/plugins.git /tmp/openai-plugins
+rsync -a --delete --exclude .git --exclude .github --exclude README.md /tmp/openai-plugins/ ./
 ```
 
-The path defaults to `../tagent-marketplace` next to the tagent checkout. The script reads the upstream repos and rewrites `.claude-plugin/marketplace.json`; review the diff, commit and push. Upstream repos are listed in tagent's `apps/backend/scripts/sync-marketplace.ts`.
+Review the diff, update the commit above, then commit and push.
