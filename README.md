@@ -1,6 +1,6 @@
 # tagent marketplace
 
-tagent's built-in plugin marketplace. For now it has three plugins, Gmail, Google Calendar and Google Drive, copied from [openai/plugins](https://github.com/openai/plugins) (at `981b02c`). It uses the same Codex marketplace layout: the marketplace is `.agents/plugins/marketplace.json`, and each plugin lives in `plugins/<name>/` with a `.codex-plugin/plugin.json` manifest, its skills, MCP servers and icons.
+tagent's built-in plugin marketplace. It has Gmail, Google Calendar and Google Drive, copied from [openai/plugins](https://github.com/openai/plugins) (at `981b02c`), and tagent's own iMessage plugin. It uses the same Codex marketplace layout: the marketplace is `.agents/plugins/marketplace.json`, and each plugin lives in `plugins/<name>/` with a `.codex-plugin/plugin.json` manifest, its skills, MCP servers and icons.
 
 tagent reads this repo from GitHub, so changes pushed here show up in tagent's plugin directory within about 30 minutes, without a tagent deploy. tagent uses each plugin's skills and MCP servers, and shows the `interface.logo` from its manifest.
 
@@ -35,3 +35,7 @@ done
 ```
 
 Upstream's manifests point at ChatGPT apps (`"apps": "./.app.json"`), which tagent doesn't use, and its `.mcp.json` files have no `tools`. Remove the `apps` line, put the `tools` lists back, review the diff and update the commit above, then commit and push.
+
+## iMessage
+
+`plugins/imessage/` is tagent's own plugin. It wraps [imsg](https://github.com/openclaw/imsg) as a **host mod**: its MCP server is marked `"host": true` in `.mcp.json`, so it runs on the user's Mac through tagent's host bridge instead of in the agent's container. `.mcp.json` also lists the platforms it runs on (`darwin`), what the Mac needs (`requirements`), and the `settings` tagent shows on the plugin page and passes to the server as env vars. See the host mods section of tagent's README for how host access and the bridge work.

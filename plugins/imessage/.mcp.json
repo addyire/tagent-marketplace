@@ -1,0 +1,73 @@
+{
+  "mcpServers": {
+    "imsg": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server.mjs"],
+      "host": true,
+      "platforms": ["darwin"],
+      "requirements": [
+        "macOS 14 or newer, signed in to Messages",
+        "imsg: brew install steipete/tap/imsg",
+        "Node.js on the Mac (runs the plugin's server)",
+        "Full Disk Access for the app running the host bridge (to read Messages)",
+        "Automation → Messages for the same app (to send)"
+      ],
+      "settings": {
+        "IMSG_BIN": {
+          "title": "imsg command",
+          "description": "Name or full path of the imsg binary on the Mac.",
+          "default": "imsg",
+          "placeholder": "/opt/homebrew/bin/imsg"
+        },
+        "IMSG_ALLOWED_CHATS": {
+          "title": "Only these chats",
+          "description": "Comma-separated chat ids (from List chats). Leave empty to allow every chat. When set, messages can't go to new recipients.",
+          "default": "",
+          "placeholder": "42, 57"
+        },
+        "IMSG_CONTACTS": {
+          "title": "Show contact names",
+          "description": "Resolve phone numbers and emails to names from Contacts.",
+          "type": "boolean",
+          "default": true
+        },
+        "IMSG_SERVICE": {
+          "title": "Send new messages with",
+          "description": "auto picks iMessage or SMS from the conversation's history.",
+          "type": "enum",
+          "options": ["auto", "imessage", "sms"],
+          "default": "auto"
+        },
+        "IMSG_SMS_FALLBACK": {
+          "title": "Fall back to SMS",
+          "description": "Retry over SMS when a phone number turns out not to be on iMessage.",
+          "type": "boolean",
+          "default": true
+        },
+        "IMSG_REGION": {
+          "title": "Phone number region",
+          "description": "Country code used for phone numbers written without +country (e.g. US, GB).",
+          "default": "US"
+        }
+      },
+      "tools": {
+        "list_chats": {
+          "title": "List chats",
+          "readOnly": true
+        },
+        "chat_details": {
+          "title": "Get chat details",
+          "readOnly": true
+        },
+        "read_messages": {
+          "title": "Read messages",
+          "readOnly": true
+        },
+        "send_message": {
+          "title": "Send message",
+          "readOnly": false
+        }
+      }
+    }
+  }
+}

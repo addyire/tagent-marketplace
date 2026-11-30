@@ -1,0 +1,24 @@
+{
+  "name": "imessage",
+  "version": "0.1.0",
+  "description": "Read and send iMessage and SMS from your Mac with imsg. Runs on the host through tagent's host bridge.",
+  "author": {
+    "name": "tagent"
+  },
+  "homepage": "https://github.com/openclaw/imsg",
+  "license": "MIT",
+  "keywords": ["imessage", "sms", "messages", "mac", "host"],
+  "interface": {
+    "displayName": "iMessage",
+    "shortDescription": "Read and send iMessage and SMS from your Mac.",
+    "longDescription": "List chats, read messages and send texts or files from the Messages app on your Mac, through imsg. It runs on the host, not in the agent's container, so it needs host access turned on for the agent server and the host bridge running on a Mac.",
+    "developerName": "tagent",
+    "category": "Communication",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/openclaw/imsg",
+    "brandColor": "#34C759",
+    "composerIcon": "./assets/imessage.svg",
+    "logo": "./assets/imessage.svg",
+    "screenshots": []
+  }
+}
