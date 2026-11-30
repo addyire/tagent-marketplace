@@ -14,6 +14,128 @@
         "callback_port": 12798,
         "client_id": "<GMAIL_PUBLIC_CLIENT_ID>",
         "client_secret": "<GMAIL_CLIENT_SECRET>"
+      },
+      "tools": {
+        "create_draft": {
+          "title": "Create draft email",
+          "readOnly": false
+        },
+        "update_draft": {
+          "title": "Update draft email",
+          "readOnly": false
+        },
+        "send_message": {
+          "title": "Send email message",
+          "readOnly": false
+        },
+        "reply": {
+          "title": "Reply to email",
+          "readOnly": false
+        },
+        "forward": {
+          "title": "Forward email",
+          "readOnly": false
+        },
+        "list_drafts": {
+          "title": "List draft emails",
+          "readOnly": true
+        },
+        "get_draft": {
+          "title": "Get draft email",
+          "readOnly": true
+        },
+        "get_thread": {
+          "title": "Get email thread",
+          "readOnly": true
+        },
+        "get_message": {
+          "title": "Get email message",
+          "readOnly": true
+        },
+        "search_threads": {
+          "title": "Search email threads",
+          "readOnly": true
+        },
+        "label_thread": {
+          "title": "Add labels to thread",
+          "readOnly": false
+        },
+        "unlabel_thread": {
+          "title": "Remove labels from thread",
+          "readOnly": false
+        },
+        "apply_sensitive_thread_label": {
+          "title": "Apply sensitive label (Trash or Spam) to thread",
+          "readOnly": false
+        },
+        "trash_thread": {
+          "title": "Move thread to Trash",
+          "readOnly": false
+        },
+        "untrash_thread": {
+          "title": "Remove thread from Trash",
+          "readOnly": false
+        },
+        "mark_thread_spam": {
+          "title": "Mark thread as Spam",
+          "readOnly": false
+        },
+        "unmark_thread_spam": {
+          "title": "Unmark thread as Spam",
+          "readOnly": false
+        },
+        "list_labels": {
+          "title": "List labels",
+          "readOnly": true
+        },
+        "label_message": {
+          "title": "Add labels to message",
+          "readOnly": false
+        },
+        "update_message_labels": {
+          "title": "Modify message labels",
+          "readOnly": false
+        },
+        "unlabel_message": {
+          "title": "Remove labels from message",
+          "readOnly": false
+        },
+        "apply_sensitive_message_label": {
+          "title": "Apply sensitive label (Trash or Spam) to message",
+          "readOnly": false
+        },
+        "trash_message": {
+          "title": "Move message to Trash",
+          "readOnly": false
+        },
+        "untrash_message": {
+          "title": "Remove message from Trash",
+          "readOnly": false
+        },
+        "mark_message_spam": {
+          "title": "Mark message as Spam",
+          "readOnly": false
+        },
+        "unmark_message_spam": {
+          "title": "Unmark message as Spam",
+          "readOnly": false
+        },
+        "create_label": {
+          "title": "Create label",
+          "readOnly": false
+        },
+        "create_filter": {
+          "title": "Create filter",
+          "readOnly": false
+        },
+        "update_label": {
+          "title": "Update label",
+          "readOnly": false
+        },
+        "list_filters": {
+          "title": "List filters",
+          "readOnly": true
+        }
       }
     }
   }

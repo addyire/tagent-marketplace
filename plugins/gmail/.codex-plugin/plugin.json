@@ -1,7 +1,7 @@
 {
   "name": "gmail",
   "version": "0.1.9",
-  "description": "Work with Gmail using the configured Gmail app connector.",
+  "description": "Read, search, draft, send and organize Gmail.",
   "author": {
     "name": "OpenAI",
     "email": "support@openai.com",
@@ -20,11 +20,10 @@
     "threads",
     "drafts"
   ],
-  "apps": "./.app.json",
   "interface": {
     "displayName": "Gmail",
     "shortDescription": "Read and manage Gmail",
-    "longDescription": "Use Gmail to summarize inbox activity, draft replies, and organize email threads through the connected Gmail app.",
+    "longDescription": "Use Gmail to summarize inbox activity, draft replies, and organize email threads.",
     "developerName": "OpenAI",
     "category": "Communication",
     "capabilities": [

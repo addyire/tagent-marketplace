@@ -21,6 +21,44 @@
         "callback_port": 12798,
         "client_id": "<GOOGLE_CALENDAR_PUBLIC_CLIENT_ID>",
         "client_secret": "<GOOGLE_CALENDAR_CLIENT_SECRET>"
+      },
+      "tools": {
+        "list_events": {
+          "title": "List events",
+          "readOnly": true
+        },
+        "get_event": {
+          "title": "Get event",
+          "readOnly": true
+        },
+        "list_calendars": {
+          "title": "List calendars",
+          "readOnly": true
+        },
+        "suggest_time": {
+          "title": "Suggest meeting times",
+          "readOnly": true
+        },
+        "create_event": {
+          "title": "Create event",
+          "readOnly": false
+        },
+        "update_event": {
+          "title": "Update event",
+          "readOnly": false
+        },
+        "delete_event": {
+          "title": "Delete event",
+          "readOnly": false
+        },
+        "respond_to_event": {
+          "title": "Respond to event",
+          "readOnly": false
+        },
+        "search_events": {
+          "title": "Search events",
+          "readOnly": true
+        }
       }
     }
   }

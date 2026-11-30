@@ -23,7 +23,6 @@
     "scheduling",
     "productivity"
   ],
-  "apps": "./.app.json",
   "interface": {
     "displayName": "Google Calendar",
     "shortDescription": "Manage Google Calendar events",

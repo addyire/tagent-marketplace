@@ -25,7 +25,6 @@
     "productivity"
   ],
   "skills": "./skills/",
-  "apps": "./.app.json",
   "interface": {
     "displayName": "Google Drive",
     "shortDescription": "Drive, Docs, Sheets or Slides",
